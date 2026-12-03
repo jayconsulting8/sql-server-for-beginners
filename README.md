@@ -13,7 +13,7 @@ All names and numbers in these files are made up.
 
 | Lesson | Video | Files |
 |---|---|---|
-| 2. Your first 5 SQL queries | (YouTube link) | [lesson-02](lesson-02) |
+| 2. Your first 5 SQL queries | [Watch on YouTube](https://youtu.be/xytgwRhL-Lo) | [lesson-02](lesson-02) |
 
 ## How to use the files
 
