@@ -8,12 +8,14 @@ All names and numbers in these files are made up.
 
 - SQL Server Express (free)
 - SQL Server Management Studio (SSMS) (free)
+- Power BI Desktop (free, from Lesson 3)
 
 ## Lessons
 
 | Lesson | Video | Files |
 |---|---|---|
 | 2. Your first 5 SQL queries | [Watch on YouTube](https://youtu.be/xytgwRhL-Lo) | [lesson-02](lesson-02) |
+| 3. Power BI from SQL Server, your first report | (coming soon) | [lesson-03](lesson-03) |
 
 ## How to use the files
 
