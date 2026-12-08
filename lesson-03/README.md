@@ -1,5 +1,7 @@
 # Lesson 3: Power BI from SQL Server, your first report
 
+▶ Watch the video: https://youtu.be/7dli5sqZiL4
+
 - **Lesson3_View.sql**: creates the SalesDetails view that Power BI loads. Run SampleShop.sql from [lesson-02](../lesson-02) first.
 
 You also need Power BI Desktop (free from the Microsoft Store, Windows only).

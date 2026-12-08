@@ -15,7 +15,7 @@ All names and numbers in these files are made up.
 | Lesson | Video | Files |
 |---|---|---|
 | 2. Your first 5 SQL queries | [Watch on YouTube](https://youtu.be/xytgwRhL-Lo) | [lesson-02](lesson-02) |
-| 3. Power BI from SQL Server, your first report | (coming soon) | [lesson-03](lesson-03) |
+| 3. Power BI from SQL Server, your first report | [Watch on YouTube](https://youtu.be/7dli5sqZiL4) | [lesson-03](lesson-03) |
 
 ## How to use the files
 
